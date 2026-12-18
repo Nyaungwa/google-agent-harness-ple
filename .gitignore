@@ -5,3 +5,5 @@ __pycache__/
 *.pyc
 runs/
 node_modules/
+docs/journal/
+docs/reading_pack_5_tasks.md
